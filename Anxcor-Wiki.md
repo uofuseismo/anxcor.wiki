@@ -1,5 +1,3 @@
-# Anxcor Wiki Home
-
 
 ## Getting Started
 
