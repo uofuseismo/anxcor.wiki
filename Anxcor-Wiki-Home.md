@@ -1,6 +1,6 @@
 ## Know Before you Go
 
-### Why Anxcor ?
+### [Why Anxcor ?](https://github.com/uofuseismo/anxcor/wiki/Why-Anxcor-%3F)
 ### Intended Scope
 ## Getting Started
 
