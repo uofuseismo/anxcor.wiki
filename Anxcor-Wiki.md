@@ -1,7 +1,7 @@
 
 ## Getting Started
 
-### Installation
+### [Installation](https://github.com/uofuseismo/anxcor/wiki/Installation)
 ### Quick Overview
 ### Examples
 ### FAQ
