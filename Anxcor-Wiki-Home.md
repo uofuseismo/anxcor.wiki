@@ -1,4 +1,7 @@
+## Know Before you Go
 
+### Why Anxcor ?
+### Intended Scope
 ## Getting Started
 
 ### [Installation](https://github.com/uofuseismo/anxcor/wiki/Installation)
