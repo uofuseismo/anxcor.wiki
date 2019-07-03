@@ -7,7 +7,7 @@ Welcome to the Anxcor wiki! if there is some documentation you would like clarif
 ## Getting Started
 
 ### [Installation](https://github.com/uofuseismo/anxcor/wiki/Installation)
-### Quick Overview
+### [Quick Overview](https://github.com/uofuseismo/anxcor/wiki/Quick-Overview)
 ### Examples
 ### FAQ
 
