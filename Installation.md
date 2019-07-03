@@ -4,9 +4,13 @@ Anxcor was designed to seamlessly integrate with anaconda and pip. Eventually, w
 conda config --add channels conda-forge
 conda install numpy scipy pandas xarray obspy bottleneck
 ```
-at the moment we only recommend installing anxcor via pip
+for released versions, you can use the standard pip install
 ```
 pip install anxcor
+```
+or the up-to-date install from the master branch
+```
+pip install git+git://github.com/uofuseismo/anxcor.git
 ```
 ## Optional Dependencies
 Anxcor can work without optional dask or obsplus dependencies, but in case you want parallel execution and/or a great waveform repo manager, we suggest installing them via:
