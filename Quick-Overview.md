@@ -369,4 +369,4 @@ plt.gca().tick_params(axis='y', labelcolor='white')
 plt.show()
 ```
 
-![](git_images/example_1.png)
+![](https://github.com/uofuseismo/anxcor/blob/master/git_images/example_1.png)
